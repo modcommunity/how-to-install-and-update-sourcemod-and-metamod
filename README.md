@@ -10,6 +10,7 @@ A guide on how to **install** and **update** both [MetaMod](https://www.sourcemm
  * [How To Install SourceMod](#p-66-how-to-install-sourcemod-5)
      * [Updating](#p-66-updating-6)
      * [Confirmation](#p-66-confirmation-7)
+     * [Using The GameSpice App (Experimental)](#p-66-using-the-gamespice-app-experimental-12)
 * [Games That Utilize MetaMod & SourceMod](#p-66-games-that-utilize-metamod-sourcemod-8)
 * [What Is MetaMod (MM)?](#p-66-what-is-metamod-mm-9)
 * [What Is SourceMod (SM)?](#p-66-what-is-sourcemod-sm-10)
@@ -77,6 +78,27 @@ sm version
     Build ID: 6926:fd63fff8
     http://www.sourcemod.net/
 ```
+
+### Using The GameSpice App (Experimental)
+[**GameSpice**](https://gamespice.net) is our **open source** gaming platform (games, mods, servers and addons), and the [GameSpice App](https://gamespice.net/app) is its desktop home. Source: [github.com/gamespice-platform/app](https://github.com/gamespice-platform/app) (GPL-3.0).
+
+**It is experimental and only partly tested.** It does not install or update MetaMod or SourceMod for you, so follow the steps above. What it offers is on the server side, as a companion for the confirmation and update steps:
+
+* **Server browser** with live latency, so you can find your server and see that it is up after a restart.
+* **RCON** (Source RCON, saved per server, with command history, and commands that can go to several servers at once or be scheduled). After an install or update, run `meta version` and `sm version` to confirm MetaMod and SourceMod are loaded, as in the Confirmation steps above.
+
+Some Source games, including Team Fortress 2, Left 4 Dead 2 and Garry's Mod, are in its supported games list for mods. Server administration is the useful half here. Use it alongside your usual tools, not instead of them.
+
+**Install it**
+
+* **Linux**: one line, no root.
+
+```bash
+curl -fsSL https://gamespice.net/install.sh | sh
+```
+
+* **Windows**: `setup.exe` or `setup.msi` from the [releases page](https://github.com/gamespice-platform/app/releases). The portable build does not register the launcher or the `gs://` link handler.
+* **macOS**: the `.dmg` from the same releases page.
 
 ## Games That Utilize MetaMod & SourceMod
 Here is a small list of games where community and modded game servers utilize MetaMod and SourceMod. Keep in mind there are other games outside of this list as well.
